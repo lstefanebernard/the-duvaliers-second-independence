@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Duvaliers: Second Independence</title>
+
+  <style>
+    body {
+      background-color: #181916;
+      color: #f5eee2;
+      font-family: Georgia, serif;
+      margin: 0;
+    }
+
+    header {
+      min-height: 85vh;
+      padding: 60px 8%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .label {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #d4a76a;
+    }
+
+    h1 {
+      font-size: clamp(48px, 9vw, 110px);
+      font-weight: normal;
+      line-height: 1.1;
+      margin: 25px 0;
+    }
+
+    .subtitle {
+      font-size: 20px;
+      line-height: 1.7;
+      max-width: 600px;
+      color: #c9c3b7;
+    }
+
+    section {
+      padding: 70px 8%;
+      max-width: 800px;
+    }
+
+    h2 {
+      font-size: 36px;
+      font-weight: normal;
+    }
+
+    p {
+      line-height: 1.8;
+    }
+
+/* DOCUMENTARY OPENING SCREEN */
+
+#opening-screen {
+  position: relative;
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at center,
+      #303026 0%,
+      #181916 65%,
+      #0d0e0c 100%
+    );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.opening-content {
+  max-width: 800px;
+  animation: openingFade 1.5s ease-out both;
+}
+
+.opening-date {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #d4a76a;
+}
+
+.opening-line {
+  width: 55px;
+  height: 1px;
+  background: #d4a76a;
+  margin: 30px auto;
+}
+
+.opening-title {
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 10vw, 110px);
+  font-weight: normal;
+  line-height: 0.95;
+  letter-spacing: -2px;
+  margin: 30px 0;
+  color: #f5eee2;
+}
+
+.opening-description {
+  max-width: 530px;
+  margin: 35px auto;
+  color: #c9c3b7;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+#enter-button {
+  margin-top: 30px;
+  background: transparent;
+  color: #d4a76a;
+  border: 1px solid #d4a76a;
+  padding: 18px 30px;
+  letter-spacing: 2px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#enter-button:hover {
+  background: #d4a76a;
+  color: #181916;
+}
+
+@keyframes openingFade {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opening-content {
+    animation: none;
+  }
+}
+
+  </style>
+</head>
+
+<body>
+
+<div id="opening-screen">
+
+  <div class="opening-content">
+    <p class="opening-date">HAITI — FEBRUARY 7, 1986</p>
+
+    <div class="opening-line"></div>
+
+    <h2 class="opening-title">
+      SECOND<br>
+      INDEPENDENCE
+    </h2>
+
+    <p class="opening-description">
+      On February 7, 1986, Jean-Claude Duvalier
+      departed Haiti after nearly fifteen years
+      in power.
+      <br><br>
+      For some, the day represented liberation.
+      For others, the decades that followed
+      complicated the meaning of freedom.
+      <br><br>
+      How do we remember a country
+      that has changed?
+    </p>
+
+    <button id="enter-button" type="button">
+      ENTER THE DOCUMENTARY ↓
+    </button>
+  </div>
+
+</div>
+
+  <header>
+    <p class="label">An Interactive Oral History Documentary</p>
+
+    <h1>
+      The Duvaliers:<br>
+      Second Independence
+    </h1>
+
+    <p class="subtitle">
+      Memory, power, and the contested history
+      of Haiti's Duvalier regime, 1957–1986.
+    </p>
+
+    <p class="label">
+      Told through Haitian voices.
+    </p>
+  </header>
+
+  <section>
+    <p class="label">Introduction / 01</p>
+
+    <h2>Who Gets to Tell History?</h2>
+
+    <p>
+      This interactive documentary explores the memories
+      of Haitians who lived during the Duvalier regime.
+    </p>
+
+    <p>
+      
+<p>
+  What does it mean to remember a country that no longer
+  exists in the form you once knew?
+</p>
+
+<p>
+  Through Haitian Creole oral histories, French-language
+  archival broadcasts, family photographs, and English
+  translations, The Duvaliers: Second Independence
+  explores the relationship between personal memory,
+  political history, and nostalgia.
+</p>
+
+<p>
+  Drawing on Svetlana Boym's distinction between
+  restorative and reflective nostalgia, this documentary
+  examines how memories of Haiti under the Duvalier
+  regime can be affectionate, critical, contradictory,
+  and deeply shaped by displacement.
+</p>
+
+<p>
+  Rather than reconstructing one definitive account
+  of the past, this project invites visitors to listen
+  to the people who remember it.
+</p>
+
+    </p>
+
+    <p>
+      Original recordings in Haitian Creole and French
+      will be accompanied by English translations.
+    </p>
+  </section>
+
+</body>
+</html>

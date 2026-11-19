@@ -1,0 +1,1379 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Duvaliers: Second Independence</title>
+
+/* THE WEDDING / MEMORY CHAPTER */
+
+.memory-chapter {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 110px 8%;
+  background: linear-gradient(
+    180deg,
+    rgba(237, 220, 186, 0.95),
+    rgba(213, 187, 147, 0.95)
+  );
+  color: #39291b;
+}
+
+.memory-label {
+  color: #805b39;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.memory-title {
+  font-family: Georgia, serif;
+  font-size: clamp(50px, 8vw, 90px);
+  font-weight: normal;
+  margin: 15px 0 35px;
+}
+
+.memory-intro {
+  font-size: 20px;
+  line-height: 1.9;
+  max-width: 680px;
+}
+
+.memory-fragment {
+  max-width: 690px;
+  margin: 120px auto;
+  padding: 35px 15px;
+  border-top: 1px solid rgba(92, 64, 33, 0.35);
+}
+
+.memory-fragment span {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #805b39;
+}
+
+.memory-fragment blockquote {
+  font-size: clamp(27px, 4.5vw, 48px);
+  font-style: italic;
+  line-height: 1.45;
+  border: none;
+  padding: 0;
+  margin: 30px 0;
+  color: #38291c;
+}
+
+.memory-fragment p {
+  font-size: 13px;
+  color: #735941;
+}
+
+/* AGED PHOTOGRAPH */
+
+.wedding-photo {
+  max-width: 570px;
+  padding: 16px 16px 35px;
+  margin: 80px auto;
+  background: #eee2ca;
+  transform: rotate(2deg);
+  box-shadow: 10px 15px 30px rgba(55, 34, 16, 0.22);
+}
+
+.photo-placeholder {
+  min-height: 320px;
+  background:
+    radial-gradient(
+      ellipse at 80% 15%,
+      rgba(99, 72, 38, 0.30),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #b9a889, #78684f);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #f5ead7;
+  font-family: Arial, sans-serif;
+  letter-spacing: 3px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.photo-placeholder small {
+  margin-top: 15px;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.wedding-photo figcaption {
+  padding-top: 20px;
+  text-align: center;
+  font-size: 13px;
+  color: #6f5339;
+  font-style: italic;
+}
+
+/* REFLECTION */
+
+.memory-reflection {
+  padding: 55px;
+  margin-top: 130px;
+  background: rgba(255, 248, 232, 0.55);
+  border: 1px solid rgba(114, 84, 49, 0.25);
+}
+
+.memory-reflection h3 {
+  font-size: clamp(28px, 4vw, 44px);
+  font-style: italic;
+  font-weight: normal;
+  line-height: 1.3;
+}
+
+@media (max-width: 650px) {
+  .memory-chapter {
+    padding: 65px 22px;
+  }
+
+  .memory-fragment {
+    margin: 70px auto;
+  }
+
+  .memory-reflection {
+    padding: 25px;
+  }
+}
+
+  <style>
+    /* -------------------------
+   AGED PAPER / PERSONAL ARCHIVE STYLE
+------------------------- */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(120, 90, 50, 0.08) 0, rgba(120, 90, 50, 0.08) 70px, transparent 100px),
+    radial-gradient(circle at 80% 30%, rgba(90, 70, 40, 0.07) 0, rgba(90, 70, 40, 0.07) 90px, transparent 120px),
+    radial-gradient(circle at 40% 75%, rgba(100, 80, 50, 0.06) 0, rgba(100, 80, 50, 0.06) 75px, transparent 110px),
+    linear-gradient(to bottom, #efe4c8 0%, #e7d8b8 45%, #dcc8a3 100%);
+  color: #3d2d1f;
+  font-family: Georgia, "Times New Roman", serif;
+  margin: 0;
+  position: relative;
+}
+
+/* soft paper grain overlay */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255,255,255,0.02) 0px,
+      rgba(255,255,255,0.02) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(90,70,40,0.015) 0px,
+      rgba(90,70,40,0.015) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+  mix-blend-mode: multiply;
+  opacity: 0.6;
+  z-index: 0;
+}
+
+header,
+section,
+#opening-screen {
+  position: relative;
+  z-index: 1;
+}
+
+header {
+  min-height: 85vh;
+  padding: 60px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    linear-gradient(rgba(245, 235, 215, 0.75), rgba(239, 228, 200, 0.75)),
+    radial-gradient(circle at top right, rgba(122, 88, 42, 0.15), transparent 35%);
+  border-bottom: 1px solid rgba(90, 60, 30, 0.18);
+}
+
+.label,
+.eyebrow {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #8c5f34;
+}
+
+h1 {
+  font-size: clamp(48px, 9vw, 110px);
+  font-weight: normal;
+  line-height: 1.05;
+  margin: 25px 0;
+  color: #2f1f13;
+  text-shadow: 0 1px 0 rgba(255,255,255,0.25);
+}
+
+h2 {
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: normal;
+  color: #2d1d12;
+}
+
+h3 {
+  color: #2d1d12;
+  font-weight: normal;
+}
+
+.subtitle {
+  font-size: 20px;
+  line-height: 1.7;
+  max-width: 700px;
+  color: #5e4733;
+}
+
+p {
+  line-height: 1.85;
+  color: #4c3827;
+}
+
+section {
+  padding: 70px 8%;
+  max-width: 900px;
+  margin: 0 auto;
+  background: rgba(255, 249, 239, 0.32);
+  border-left: 1px solid rgba(112, 84, 50, 0.12);
+  border-right: 1px solid rgba(112, 84, 50, 0.12);
+}
+
+/* opening screen now becomes warm archival paper */
+#opening-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 24px;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(112, 86, 49, 0.14) 0, rgba(112, 86, 49, 0.14) 100px, transparent 140px),
+    radial-gradient(circle at 85% 75%, rgba(137, 103, 56, 0.12) 0, rgba(137, 103, 56, 0.12) 90px, transparent 130px),
+    linear-gradient(to bottom, #f1e4c6 0%, #e6d4ae 55%, #d8c09a 100%);
+  border-bottom: 1px solid rgba(90, 60, 30, 0.18);
+}
+
+.opening-content {
+  max-width: 800px;
+}
+
+.opening-date {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #8b5e35;
+}
+
+.opening-line {
+  width: 60px;
+  height: 1px;
+  background: #8b5e35;
+  margin: 26px auto;
+}
+
+.opening-title {
+  font-family: Georgia, serif;
+  font-size: clamp(52px, 10vw, 110px);
+  font-weight: normal;
+  line-height: 0.95;
+  margin: 25px 0;
+  color: #2d1d12;
+}
+
+.opening-description {
+  max-width: 560px;
+  margin: 30px auto;
+  color: #5a4330;
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+/* button/link styling */
+#enter-button {
+  display: inline-block;
+  margin-top: 28px;
+  background: rgba(255, 249, 239, 0.55);
+  color: #6c4420;
+  border: 1px solid #8b5e35;
+  padding: 16px 26px;
+  letter-spacing: 2px;
+  font-size: 12px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(80, 50, 20, 0.10);
+}
+
+#enter-button:hover {
+  background: #8b5e35;
+  color: #f8f0e2;
+  transform: translateY(-2px);
+}
+
+/* chapter cards become archival photo/document blocks */
+.chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.chapter-card {
+  display: block;
+  background: #f5ecd9;
+  border: 1px solid rgba(98, 71, 40, 0.22);
+  padding: 30px;
+  color: #3d2d1f;
+  text-decoration: none;
+  position: relative;
+  box-shadow:
+    0 10px 20px rgba(70, 45, 18, 0.10),
+    inset 0 0 0 1px rgba(255,255,255,0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* faux water-damage / stain on cards */
+.chapter-card::before {
+  content: "";
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  width: 110px;
+  height: 110px;
+  background: radial-gradient(circle, rgba(140, 103, 58, 0.10) 0, rgba(140, 103, 58, 0.06) 35%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.chapter-card::after {
+  content: "";
+  position: absolute;
+  left: 15px;
+  bottom: 10px;
+  width: 70px;
+  height: 70px;
+  background: radial-gradient(circle, rgba(102, 77, 40, 0.08) 0, transparent 65%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.chapter-card:hover {
+  transform: translateY(-4px) rotate(-0.3deg);
+  box-shadow:
+    0 14px 26px rgba(70, 45, 18, 0.14),
+    inset 0 0 0 1px rgba(255,255,255,0.4);
+}
+
+.chapter-card span {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #8b5e35;
+}
+
+.chapter-card h3 {
+  font-size: 28px;
+  margin: 18px 0 10px;
+}
+
+.chapter-card p {
+  font-size: 15px;
+  color: #5b4734;
+}
+
+/* optional “photo print” feeling for future images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  background: #f7f1e6;
+  padding: 10px 10px 28px 10px;
+  border: 1px solid rgba(90, 60, 30, 0.14);
+  box-shadow: 0 8px 20px rgba(60, 40, 20, 0.12);
+}
+
+/* make long text feel more editorial */
+blockquote {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: #3b2a1d;
+  border-left: 2px solid #9c6d3d;
+  padding-left: 18px;
+  margin-left: 0;
+}
+
+/* mobile */
+@media (max-width: 650px) {
+  .chapter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  header,
+  section {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .subtitle,
+  .opening-description {
+    font-size: 16px;
+  }
+}
+
+/* ORAL HISTORY CHAPTER */
+
+.oral-history {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.archive-photo {
+  position: relative;
+  width: min(100%, 550px);
+  margin: 50px auto;
+  padding: 15px 15px 45px;
+  background: #eee1c6;
+  transform: rotate(-2deg);
+  box-shadow: 8px 12px 25px rgba(59, 39, 18, 0.2);
+}
+
+/* Simulated water damage */
+
+.archive-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse at 90% 5%,
+      rgba(117, 82, 45, 0.30),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 5% 85%,
+      rgba(101, 72, 40, 0.24),
+      transparent 45%
+    );
+  mix-blend-mode: multiply;
+}
+
+.archive-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: 0;
+  border: none;
+  filter: sepia(0.25) contrast(0.90) saturate(0.70);
+}
+
+.archive-photo figcaption {
+  margin-top: 20px;
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: #6c5136;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* AUDIO PLAYER */
+
+.interview-container {
+  background: rgba(250, 242, 224, 0.85);
+  border: 1px solid #b69c75;
+  padding: 35px;
+  margin-top: 50px;
+  box-shadow: 5px 8px 20px rgba(74, 50, 25, 0.1);
+}
+
+.interview-container h3 {
+  font-size: 30px;
+  margin: 15px 0;
+}
+
+.interview-container audio {
+  width: 100%;
+  margin: 25px 0;
+}
+
+.translation {
+  border-top: 1px solid #cbb897;
+  padding-top: 20px;
+}
+
+.translation summary {
+  cursor: pointer;
+  color: #704a29;
+  font-size: 17px;
+}
+
+.translation p {
+  font-style: italic;
+  line-height: 1.9;
+}
+
+.source-note {
+  margin-top: 25px;
+  font-size: 12px;
+  color: #80684d;
+}
+
+/* VINTAGE INTERACTIVE RADIO */
+
+.vintage-radio {
+  position: sticky;
+  bottom: 12px;
+  z-index: 100;
+  background: #62452e;
+  color: #f5e5c5;
+  border: 8px solid #49301f;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+  font-family: Arial, sans-serif;
+}
+
+.radio-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #e7c89a;
+}
+
+.on-air {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.radio-light {
+  display: inline-block;
+  background: #f1ae64;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  opacity: 0.35;
+}
+
+.vintage-radio.playing .radio-light {
+  opacity: 1;
+  animation: radioPulse 1s infinite alternate;
+}
+
+.radio-display {
+  text-align: center;
+  margin: 15px 0;
+  padding: 12px;
+  background: #2e291f;
+  border: 2px solid #92704d;
+  border-radius: 5px;
+}
+
+.radio-display p {
+  color: #f0d2a2;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.radio-display small {
+  color: #ba9a6e;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.radio-waves {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 34px;
+}
+
+.radio-waves span {
+  width: 4px;
+  height: 8px;
+  background: #d6a267;
+  border-radius: 4px;
+}
+
+.vintage-radio.playing .radio-waves span {
+  animation: waveMove 0.8s ease-in-out infinite alternate;
+}
+
+.radio-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+#radio-play {
+  background: #d5ac78;
+  color: #382619;
+  padding: 11px 15px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#radio-progress {
+  width: 100%;
+  margin-top: 14px;
+  accent-color: #d5ac78;
+}
+
+#radio-time {
+  color: #f5e5c5;
+  font-size: 12px;
+}
+
+.radio-caption {
+  text-align: center;
+  color: #fff2d7;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.5;
+  padding: 12px 5px 3px;
+  min-height: 48px;
+}
+
+@keyframes radioPulse {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+@keyframes waveMove {
+  from { height: 5px; }
+  to { height: 28px; }
+}
+
+/* PORT-AU-PRINCE BACKGROUND */
+
+body {
+  background-image:
+    linear-gradient(
+      rgba(235, 221, 194, 0.55),
+      rgba(235, 221, 194, 0.70)
+    ),
+    url("photos/port-au-prince.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Let the photograph show behind the content */
+
+section {
+  background: rgba(245, 235, 215, 0.65);
+}
+
+/* ====================================
+   SECOND INDEPENDENCE
+   DARK ARCHIVAL DESIGN
+==================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #11100e;
+  color: #eee0c9;
+}
+
+/* Dark cinematic opening */
+
+#opening-screen {
+  background:
+    radial-gradient(
+      ellipse at 50% 35%,
+      #302820 0%,
+      #171411 50%,
+      #0b0a09 100%
+    );
+  color: #eee0c9;
+}
+
+.opening-title {
+  color: #f3e8d5;
+}
+
+.opening-date,
+.label,
+.eyebrow {
+  color: #c39a68;
+}
+
+.opening-description,
+.subtitle {
+  color: #c4b7a4;
+}
+
+/* Main documentary title */
+
+header {
+  background: #151310;
+  color: #f3e8d5;
+  border-bottom: 1px solid #5d4936;
+}
+
+h1,
+h2,
+h3 {
+  color: #f3e8d5;
+}
+
+/* Dark chapters */
+
+section {
+  background: rgba(23, 20, 17, 0.94);
+  color: #e8dbc6;
+  border-left: 1px solid #47392c;
+  border-right: 1px solid #47392c;
+}
+
+section p {
+  color: #c9bba5;
+}
+
+/* Archival chapter cards */
+
+.chapter-card {
+  background: #29241d;
+  color: #eee0c9;
+  border: 1px solid #675039;
+}
+
+.chapter-card h3 {
+  color: #f3e8d5;
+}
+
+.chapter-card p {
+  color: #c3b39e;
+}
+
+.chapter-card:hover {
+  background: #383024;
+  border-color: #c39a68;
+}
+
+/* Keep photographs aged and weathered */
+
+.archive-photo {
+  background: #e2cda8;
+  box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.55),
+    0 0 35px rgba(174, 133, 76, 0.08);
+}
+
+.archive-photo figcaption {
+  color: #614831;
+}
+
+/* Radio remains warm and illuminated */
+
+.interview-container {
+  background: #30221b;
+  border: 1px solid #916d4a;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.40);
+}
+
+/* Readable transcript text */
+
+.translation p,
+.source-note {
+  color: #e0ccb0;
+}
+
+blockquote {
+  color: #e9d8bc;
+  border-left-color: #c39a68;
+}
+
+/* Keyboard focus */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #e5b87e;
+  outline-offset: 4px;
+}
+
+/* RADIO THAT FOLLOWS THE SCROLL */
+
+.interview-container {
+  position: sticky;
+  top: 20px;
+  z-index: 20;
+}
+
+/* Room for the radio inside its chapter */
+
+.oral-history {
+  min-height: 140vh;
+}
+
+/* Keep the player usable on smaller screens */
+
+@media (max-width: 650px) {
+  .interview-container {
+    top: 8px;
+    padding: 18px;
+  }
+}
+
+/* CHAPTER ONE — PORT-AU-PRINCE BACKGROUND */
+
+#voices {
+  position: relative;
+  isolation: isolate;
+  background: #171411;
+  min-height: 160vh;
+}
+
+#voices::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(12, 10, 8, 0.25),
+      rgba(12, 10, 8, 0.48)
+    ),
+    url("photos/port-au-prince.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  filter: sepia(0.22) saturate(0.75);
+}
+
+#voices > h2,
+#voices > p {
+  position: relative;
+  color: #f5ead8;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+}
+
+@media (max-width: 768px) {
+  #voices::before {
+    background-attachment: scroll;
+  }
+}
+
+/* SOUND-REACTIVE RADIO VISUALIZER */
+
+.radio-waves {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+  width: 100%;
+  height: 110px;
+  overflow: hidden;
+}
+
+.radio-waves .wave-bar {
+  flex: 1;
+  max-width: 7px;
+  min-width: 2px;
+  height: 5px;
+  background: #fff5e6;
+  border-radius: 6px;
+  box-shadow: 0 0 5px rgba(255, 244, 220, 0.25);
+  transition: height 0.06s linear;
+}
+
+.vintage-radio.playing .wave-bar {
+  background: #fffaf0;
+  box-shadow: 0 0 9px rgba(255, 235, 200, 0.45);
+}
+
+  </style>
+</head>
+
+<body>
+
+<div id="opening-screen">
+
+  <div class="opening-content">
+    <p class="opening-date">HAITI — FEBRUARY 7, 1986</p>
+
+    <div class="opening-line"></div>
+
+    <h2 class="opening-title">
+      SECOND<br>
+      INDEPENDENCE
+    </h2>
+
+    <p class="opening-description">
+      On February 7, 1986, the Duvalier
+      departed Haiti after nearly fifteen years
+      in power.
+      <br><br>
+      For some, the day represented liberation.
+      For others, the decades that followed
+      complicated the meaning of freedom.
+      <br><br>
+      How do we remember a country
+      that has changed?
+    </p>
+
+    <button id="enter-button" type="button">
+      ENTER THE DOCUMENTARY ↓
+    </button>
+  </div>
+
+</div>
+
+  <header>
+    <p class="label">An Interactive Oral History Documentary</p>
+
+    <h1>
+      The Duvaliers:<br>
+      Second Independence
+    </h1>
+
+    <p class="subtitle">
+      Memory, power, and the contested history
+      of Haiti's Duvalier regime, 1957–1986.
+    </p>
+
+    <p class="label">
+      Told through Haitian voices.
+    </p>
+  </header>
+
+  <section>
+    <p class="label">Introduction / 01</p>
+
+    <h2>Who Gets to Tell History?</h2>
+
+    <p>
+      This interactive documentary explores the memories
+      of Haitians who lived during the Duvalier regime.
+    </p>
+
+    <p>
+      
+<p>
+  What does it mean to remember a country that no longer
+  exists in the form you once knew?
+</p>
+
+<p>
+  Through Haitian Creole oral histories, French-language
+  archival broadcasts, family photographs, and English
+  translations, The Duvaliers: Second Independence
+  explores the relationship between personal memory,
+  political history, and nostalgia.
+</p>
+
+<p>
+  Drawing on Svetlana Boym's distinction between
+  restorative and reflective nostalgia, this documentary
+  examines how memories of Haiti under the Duvalier
+  regime can be affectionate, critical, contradictory,
+  and deeply shaped by displacement.
+</p>
+
+<p>
+  Rather than reconstructing one definitive account
+  of the past, this project invites visitors to listen
+  to the people who remember it.
+</p>
+
+    </p>
+
+    <p>
+      Original recordings in Haitian Creole and French
+      will be accompanied by English translations.
+    </p>
+  </section>
+
+<section id="voices" class="oral-history">
+
+  <p class="label">CHAPTER ONE / ORAL HISTORY</p>
+
+  <h2>The Haiti They Remember</h2>
+
+  <p>
+    Through the memories of Andremene Chatelier,
+    this chapter explores the relationship between
+    personal nostalgia and political history.
+  </p>
+
+  
+<figure class="archive-photo">
+  <img
+   src="photos/port-au-prince.jpg"
+    alt="Archival photograph of Port-au-Prince, Haiti"
+  >
+
+  <figcaption>
+    Port-au-Prince, Haiti
+    <br>
+    <small>Archival photograph — date and source to be verified</small>
+  </figcaption>
+</figure>
+
+
+  <div class="interview-container">
+
+    <p class="label">RECORDED TESTIMONY / HAITIAN CREOLE</p>
+
+    <h3>Andremene Chatelier</h3>
+
+   
+<div class="vintage-radio">
+
+  <div class="radio-top">
+    <span>RADIO AYITI / ARCHIVE 01</span>
+    <span class="on-air">
+      <span class="radio-light"></span>
+      ON AIR
+    </span>
+  </div>
+
+  <div class="radio-display">
+    <div class="radio-waves" id="radio-waves"></div>
+
+    <p>ANDREMENE CHATELIER</p>
+    <small>ORIGINAL AUDIO / HAITIAN CREOLE</small>
+  </div>
+
+  <audio id="archive-audio" preload="metadata">
+   <source src="audio/andremene-haiti.mp3.mp4" type="audio/mp4">
+  </audio>
+
+  <div class="radio-controls">
+    <button id="radio-play" type="button">
+      ▶ PLAY RECORDING
+    </button>
+
+    <span id="radio-time">00:00</span>
+  </div>
+
+  <input
+    id="radio-progress"
+    type="range"
+    min="0"
+    max="100"
+    value="0"
+    aria-label="Audio playback position"
+  >
+
+  <div class="radio-caption" id="radio-caption"
+       aria-live="off">
+    
+<span id="english-caption">
+  "Port-au-Prince was beautiful during this time if you were
+to go to Port-au-Prince during this time... Beautiful things
+if you go to Port-au-Prince Beautiful things, beautiful homes, beautiful."
+</span>
+
+  </div>
+
+</div>
+
+
+    <details class="translation">
+      <summary>Read English Translation</summary>
+
+      <p>
+        English translation of the selected
+        Haitian Creole excerpt will appear here.
+      </p>
+    </details>
+
+    <p class="source-note">
+      Original language: Haitian Creole<br>
+      English translation provided for accessibility.
+    </p>
+
+  </div>
+
+</section>
+
+<script>
+  const radio = document.querySelector(".vintage-radio");
+  const audio = document.getElementById("archive-audio");
+  const playButton = document.getElementById("radio-play");
+  const progress = document.getElementById("radio-progress");
+  const timeDisplay = document.getElementById("radio-time");
+  const waves = document.getElementById("radio-waves");
+
+  // Create animated light bars
+  for (let i = 0; i < 25; i++) {
+    const bar = document.createElement("span");
+    bar.style.animationDelay = `${i * 0.07}s`;
+    waves.appendChild(bar);
+  }
+
+  playButton.addEventListener("click", async () => {
+    if (audio.paused) {
+      try {
+        await audio.play();
+      } catch (error) {
+        console.error("Audio could not play:", error);
+      }
+    } else {
+      audio.pause();
+    }
+  });
+
+  audio.addEventListener("play", () => {
+    radio.classList.add("playing");
+    playButton.textContent = "Ⅱ PAUSE RECORDING";
+  });
+
+  audio.addEventListener("pause", () => {
+    radio.classList.remove("playing");
+    playButton.textContent = "▶ PLAY RECORDING";
+  });
+
+  audio.addEventListener("timeupdate", () => {
+    if (!Number.isFinite(audio.duration) || audio.duration <= 0) return;
+
+    progress.value = (audio.currentTime / audio.duration) * 100;
+
+    const minutes = Math.floor(audio.currentTime / 60);
+    const seconds = Math.floor(audio.currentTime % 60);
+
+    timeDisplay.textContent =
+      `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+  });
+
+  progress.addEventListener("input", () => {
+    if (Number.isFinite(audio.duration) && audio.duration > 0) {
+      audio.currentTime = (Number(progress.value) / 100) * audio.duration;
+    }
+  });
+
+  audio.addEventListener("ended", () => {
+    radio.classList.remove("playing");
+    progress.value = 0;
+  });
+</script>
+
+<script type="text/plain">
+/* LIVE AUDIO FREQUENCY VISUALIZER */
+
+(function () {
+  const audio = document.getElementById("archive-audio");
+  const waves = document.getElementById("radio-waves");
+
+  if (!audio || !waves) return;
+
+  const barCount = 56;
+  const bars = [];
+
+  // Clear any existing decorative bars
+  waves.innerHTML = "";
+
+  for (let i = 0; i < barCount; i++) {
+    const bar = document.createElement("span");
+    bar.className = "wave-bar";
+    waves.appendChild(bar);
+    bars.push(bar);
+  }
+
+  let context;
+  let analyser;
+  let frequencyData;
+  let animationId;
+
+  function initializeAudio() {
+    if (context) return;
+
+    const AudioContextClass =
+      window.AudioContext || window.webkitAudioContext;
+
+    if (!AudioContextClass) return;
+
+    context = new AudioContextClass();
+
+    const source =
+      context.createMediaElementSource(audio);
+
+    analyser = context.createAnalyser();
+    analyser.fftSize = 256;
+    analyser.smoothingTimeConstant = 0.78;
+
+    source.connect(analyser);
+    analyser.connect(context.destination);
+
+    frequencyData = new Uint8Array(
+      analyser.frequencyBinCount
+    );
+  }
+
+  function animate() {
+    if (!analyser) return;
+
+    analyser.getByteFrequencyData(frequencyData);
+
+    bars.forEach((bar, index) => {
+      const frequencyIndex = Math.floor(
+        index / bars.length * frequencyData.length * 0.7
+      );
+
+      const amplitude =
+        frequencyData[frequencyIndex] / 255;
+
+      const height = 5 + amplitude * 95;
+
+      bar.style.height = height + "px";
+    });
+
+    animationId = requestAnimationFrame(animate);
+  }
+
+ audio.addEventListener("play", async () => {
+  try {
+    initializeAudio();
+
+    if (context && context.state !== "running") {
+      await context.resume();
+    }
+
+      cancelAnimationFrame(animationId);
+      animate();
+    } catch (error) {
+      console.error("Visualizer error:", error);
+    }
+  });
+
+  function stopAnimation() {
+    cancelAnimationFrame(animationId);
+
+    bars.forEach(bar => {
+      bar.style.height = "5px";
+    });
+  }
+
+  audio.addEventListener("pause", stopAnimation);
+  audio.addEventListener("ended", stopAnimation);
+})();
+</script>
+
+<!-- CHAPTER: THE WEDDING -->
+
+<section id="wedding" class="memory-chapter">
+
+  <p class="memory-label">
+    CHAPTER TWO / 1980
+  </p>
+
+  <h2 class="memory-title">
+    The Wedding
+  </h2>
+
+  <p class="memory-intro">
+    In 1980, Jean-Claude Duvalier married
+    Michèle Bennett in Haiti.
+
+    For people living outside Port-au-Prince,
+    the wedding was often experienced through
+    newspaper photographs, stories, and
+    accounts passed between communities.
+  </p>
+
+  <div class="memory-fragment">
+    <span>01 / THE CELEBRATION</span>
+
+    <blockquote>
+      "We heard them say it was a
+      beautiful wedding."
+    </blockquote>
+
+    <p>— Andremene Chatelier, translated interview</p>
+  </div>
+
+  <figure class="wedding-photo">
+    <div class="photo-placeholder">
+      ARCHIVAL PHOTOGRAPH
+      <small>Wedding image to be added</small>
+    </div>
+
+    <figcaption>
+      Jean-Claude Duvalier and Michèle Bennett,
+      1980. Image source pending.
+    </figcaption>
+  </figure>
+
+  <div class="memory-fragment">
+    <span>02 / DISTANCE</span>
+
+    <blockquote>
+      "We came from the outer city.
+      Things never got to us."
+    </blockquote>
+
+    <p>— Andremene Chatelier, translated interview</p>
+  </div>
+
+  <div class="memory-fragment">
+    <span>03 / REMEMBERING</span>
+
+    <blockquote>
+      "But we didn't have phones at the time,
+      so we didn't know."
+    </blockquote>
+
+    <p>— Andremene Chatelier, translated interview</p>
+  </div>
+
+  <div class="memory-reflection">
+    <p class="memory-label">
+      A QUESTION OF MEMORY
+    </p>
+
+    <h3>
+      Can we be nostalgic for
+      something we never saw?
+    </h3>
+
+    <p>
+      Drawing on Svetlana Boym's ideas about
+      reflective nostalgia, this chapter considers
+      how personal memory is shaped by distance,
+      fragments, and stories told by others.
+    </p>
+  </div>
+
+</section>
+
+</body>
+</html>
