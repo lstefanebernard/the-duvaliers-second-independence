@@ -1,0 +1,168 @@
+/* Scroll-led chapters layered over the original dark archival theme. */
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+.scroll-chapter { position: relative; isolation: isolate; max-width: none; padding: 0; border: 0; }
+#voices, #wedding { background: #171411; min-height: 100vh; color: #eee0c9; }
+#voices::before { content: none; }
+.chapter-backdrop { position: sticky; top: 0; height: 100vh; height: 100svh; margin-bottom: -100vh; margin-bottom: -100svh; overflow: hidden; z-index: 0; pointer-events: none; }
+.backdrop-image { position: absolute; inset: 0; background-position: center; background-size: cover; opacity: 0; transition: opacity 900ms ease; filter: sepia(.22) saturate(.75); }
+.backdrop-image.is-active { opacity: 1; }
+.chapter-backdrop::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(12,10,8,.78), rgba(12,10,8,.12) 70%), linear-gradient(0deg, rgba(12,10,8,.55), transparent 35%); }
+.chapter-content { position: relative; z-index: 1; padding: 90px clamp(20px,6vw,100px); }
+.chapter-content > h2 { font-size: clamp(40px,6vw,90px); margin-top: 20px; }
+.chapter-content > p { max-width: 680px; }
+#voices .chapter-content > p, #voices .chapter-content > h2 { color: #f5ead8; text-shadow: 0 2px 8px #000; }
+.voices-layout, .wedding-layout { display: grid; grid-template-columns: minmax(300px,440px) minmax(0,1fr); gap: clamp(28px,6vw,100px); align-items: start; }
+.interview-container { margin-top: 32px; padding: 22px; }
+.voices-layout > .interview-container, .wedding-layout > .interview-container { position: sticky; top: 20px; max-height: calc(100vh - 40px); max-height: calc(100svh - 40px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #92704d #30221b; }
+.interview-container h3 { font-size: 28px; }
+.city-sequence { min-width: 0; }
+.sequence-intro { font-style: italic; text-shadow: 0 2px 8px #000; color: #f5ead8; }
+.city-sequence .scene-step { margin: 0; width: 100%; min-height: 110vh; min-height: 110svh; display: flex; flex-direction: column; justify-content: flex-end; padding: 10vh 0; transform: none; background: transparent; box-shadow: none; }
+.city-sequence .scene-step::after { content: none; }
+.city-sequence .scene-step figcaption { color: #f5ead8; text-shadow: 0 2px 6px #000; font-size: 1rem; background: rgba(20,17,14,.8); padding: 20px; align-self: flex-end; max-width: 340px; text-align: left; }
+.scroll-ready .city-sequence .scene-step > img { display: none; }
+.wedding-backdrop { background: #131313 url('photos/wedding-article-excerpt.png') center top / cover no-repeat; }
+.wedding-backdrop::after { background: linear-gradient(90deg, rgba(10,9,8,.83),rgba(10,9,8,.4) 60%,rgba(10,9,8,.2)); }
+.memory-label, .memory-fragment span { color: #c39a68; font-size: .875rem; }
+.memory-title, .memory-fragment blockquote { color: #f3e8d5; }
+.memory-intro { color: #e8dbc6; text-shadow: 0 2px 8px #000; }
+.memory-fragment { margin: 90px 0; padding: 28px; background: rgba(19,17,14,.88); border-top-color: #92704d; }
+.memory-fragment p { color: #c9bba5; font-size: .875rem; }
+.wedding-photo { width: min(100%,570px); margin: 80px auto; background: #eee2ca; }
+.wedding-photo img { width: 100%; padding: 0; border: 0; box-shadow: none; }
+.wedding-portrait { transform: rotate(-2deg); }
+.wedding-photo figcaption { color: #614831; font-size: .875rem; }
+.memory-reflection { max-width: 800px; margin: 100px auto 0; background: rgba(23,20,17,.94); border-color: #675039; }
+.article-source { max-width: 800px; margin: 100px auto 0; background: rgba(23,20,17,.95); padding: 25px; }
+.article-source img { padding: 0; border: 0; }
+.translation summary { color: #e0ccb0; }
+.vintage-radio { position: relative; bottom: auto; padding: 14px; }
+.radio-top, .radio-controls { flex-wrap: wrap; }
+.radio-display p { color: #f0d2a2; }
+.radio-display small { font-size: .75rem; color: #e0c5a0; }
+.radio-waves { height: 55px; }
+#radio-play, .radio-play { background: #d5ac78; color: #382619; padding: 11px 15px; border: 0; cursor: pointer; font-weight: bold; }
+#radio-progress, .radio-progress { width: 100%; margin-top: 14px; accent-color: #d5ac78; }
+#radio-time, .radio-time { color: #f5e5c5; font-size: .875rem; }
+.radio-caption { font-size: 1rem; white-space: pre-line; }
+.caption-toggle { color: #fff2d7; background: transparent; border: 1px solid #d5ac78; padding: .65rem; cursor: pointer; margin-top: 1rem; font: inherit; }
+.vintage-radio .caption-note, .vintage-radio .source-note, .vintage-radio .audio-status { color: #f0d2a2; font-size: .875rem; }
+.audio-status:empty { display: none; }
+.audio-fallback { color: #f0d2a2; font-size: .875rem; }
+.source-note { font-size: .875rem; }
+.radio-enhanced audio { display: none; }
+.wedding-caption { min-height: 5rem; }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid #e5b87e; outline-offset: 4px; }
+@media (max-width: 800px) {
+ .voices-layout, .wedding-layout { grid-template-columns: minmax(0,1fr); }
+ .voices-layout > .interview-container, .wedding-layout > .interview-container { position: relative; top: auto; max-height: none; overflow: visible; }
+ .chapter-content { padding: 65px 22px; }
+ .city-sequence .scene-step { min-height: 85svh; }
+ .wedding-photo { width: calc(100% - 16px); }
+ .memory-reflection { padding: 25px; }
+ .memory-fragment { padding: 20px; }
+ .wedding-backdrop { background-size: auto 100%; }
+ .chapter-backdrop::after { background-color: rgba(12,10,8,.22); }
+}
+@media (prefers-reduced-motion: reduce) {
+ html { scroll-behavior: auto; }
+ *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+.final-chapter { min-height: 115vh; padding-bottom: 150px; }
+.final-chapter > .interview-container { position: relative; top: auto; max-width: 500px; }
+.scroll-audio-control { position: fixed; right: 16px; bottom: 16px; z-index: 200; max-width: calc(100vw - 32px); padding: 10px 14px; border: 1px solid #92704d; background: rgba(23,20,17,.96); color: #f0d2a2; box-shadow: 0 4px 16px #0006; }
+#scroll-audio-toggle { font: inherit; font-size: .875rem; color: #f0d2a2; background: transparent; border: 0; cursor: pointer; padding: 6px; }
+#scroll-audio-status { display: block; font-size: .875rem; max-width: 300px; }
+#scroll-audio-status:empty { display: none; }
+
+/* Keep the article legible as scenery without competing with foreground testimony. */
+.wedding-backdrop::after { background: linear-gradient(90deg, rgba(10,9,8,.88), rgba(10,9,8,.62) 60%, rgba(10,9,8,.45)); }
+#wedding .chapter-content > h2, #wedding .chapter-content > p { text-shadow: 0 2px 8px #000; }
+@media (max-width: 800px) { .wedding-backdrop::after { background: rgba(10,9,8,.76); } }
+
+/* Final chapter: the supplied record artwork is the full-height scene background. */
+#february { max-width: none; padding: 0; background: #11100e; }
+.february-backdrop { background: #11100e url('photos/7th-of-february-song.jpg') right center / auto 100% no-repeat; }
+.february-backdrop::after { background: linear-gradient(90deg, rgba(12,10,8,.92), rgba(12,10,8,.58) 45%, rgba(12,10,8,.12)); }
+#february .chapter-content { min-height: 130svh; padding-bottom: 140px; }
+#february h2 { max-width: 700px; text-shadow: 0 2px 10px #000; }
+#february .interview-container { position: relative; top: auto; max-width: 500px; }
+.final-source-note { text-shadow: 0 2px 6px #000; }
+.final-source-note a { color: #e0ccb0; }
+@media (max-width: 800px) {
+ .february-backdrop { background-position: center; }
+ .february-backdrop::after { background: rgba(12,10,8,.65); }
+}
+
+.wedding-photo figcaption a { color: inherit; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+
+.city-sequence figcaption a { color: inherit; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+
+.article-source a { color: #e0ccb0; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+
+/* Additional oral histories retain the existing archive palette and radio controls. */
+.chapter-navigation { position: relative; z-index: 1; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 24px; padding: 22px; background: #171411; border-bottom: 1px solid #47392c; }
+.chapter-navigation a, .historical-context a { color: #e0ccb0; text-underline-offset: 4px; }
+.chapter-navigation a { padding: 6px 0; font-size: 1rem; }
+.listening-chapter { max-width: 1200px; }
+.listening-chapter > p { max-width: 760px; }
+.editorial-note { padding-left: 20px; border-left: 2px solid #92704d; font-style: italic; }
+.interview-scene { display: grid; grid-template-columns: minmax(0,1fr) minmax(300px,440px); align-items: center; gap: 40px; min-height: 95svh; padding: 60px 0; border-top: 1px solid #675039; margin-top: 50px; scroll-margin-top: 24px; }
+.interview-introduction h3 { font-size: clamp(30px,4vw,48px); margin: 20px 0; }
+.interview-scene .interview-container { position: static; margin: 0; }
+.interview-introduction .recording-duration { color: #e0ccb0; }
+.flag-context-layout { display: grid; grid-template-columns: minmax(180px,300px) minmax(0,1fr); gap: 35px; align-items: center; }
+.flag-archive { margin: 0; }
+.flag-archive img { width: 100%; padding: 12px; }
+.flag-archive figcaption { margin-top: 16px; font-size: .875rem; line-height: 1.6; color: #c9bba5; }
+@media (max-width: 800px) {
+ .interview-scene, .flag-context-layout { grid-template-columns: minmax(0,1fr); }
+ .interview-scene { gap: 20px; padding: 40px 0; }
+ .flag-archive { max-width: 300px; }
+}
+
+/* Two recollections, using the existing archival palette and wooden radios. */
+.perspective-switch { margin: 32px 0; padding: 24px; background: rgba(23,20,17,.94); border: 1px solid #675039; }
+.perspective-switch p { max-width: 760px; }
+.perspective-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.moment-list { display: grid; gap: 10px; margin: 24px 0; }
+.moment-button { font: inherit; font-size: 1rem; text-align: left; background: #30221b; color: #f0d2a2; border: 1px solid #92704d; padding: 13px 16px; cursor: pointer; }
+.moment-button:hover, .moment-button[aria-pressed="true"] { background: #5a3f2b; }
+.moment-button small { display: block; font-size: .8rem; margin-top: 5px; color: #e0ccb0; }
+#wedding #marie-florence-long { display: block; min-height: 0; margin: 0 0 70px; padding: 24px; background: rgba(23,20,17,.94); border: 1px solid #675039; }
+#wedding #marie-florence-long .interview-container { padding: 0; margin-top: 25px; }
+#marie-long-caption { min-height: 4.5em; }
+#marie-selected-transcript p { font-size: 1rem; }
+.moment-status { font-size: .875rem; color: #e0ccb0; }
+@media(max-width:800px) { .perspective-actions { flex-direction: column; } #wedding #marie-florence-long { padding: 18px; } }
+
+.radio-journey-tools {padding: 16px 24px; background: #171411; color: #e0ccb0; text-align: center; border-top: 1px solid #675039;}
+.radio-journey-tools button {font: inherit; font-size: .875rem; padding: 10px 14px; background: #30221b; color: #f0d2a2; border: 1px solid #92704d; cursor: pointer; margin: 4px;}
+.radio-journey-tools a {color: inherit;} .radio-journey-tools details {font-size: .8rem; margin-top: 8px;}
+#radio-interlude-status {display: block; font-size: .875rem;} #madame-jan-caption {min-height: 5em;}
+
+/* Local typefaces: archival print headings, clear reading text. Available offline. */
+@font-face {font-family: 'Special Elite'; src: url('fonts/SpecialElite-Regular.ttf') format('truetype'); font-style: normal; font-weight: 400; font-display: swap;}
+@font-face {font-family: 'Libre Franklin'; src: url('fonts/LibreFranklin-Variable.ttf') format('truetype'); font-style: normal; font-weight: 100 900; font-display: swap;}
+:root {--reading-font: 'Libre Franklin', 'Segoe UI', sans-serif; --print-font: 'Special Elite', 'Courier New', monospace;}
+body, p, li, figcaption, blockquote, button, input, summary, .radio-caption, .memory-fragment blockquote {font-family: var(--reading-font);}
+body {font-weight: 400;}
+p, li {line-height: 1.8;}
+h1, h2, h3, .memory-title, .interview-container h3, .interview-introduction h3 {font-family: var(--print-font); font-weight: 400; line-height: 1.2;}
+.label, .memory-label, .memory-fragment span, .radio-top, .radio-display p, .flag-era {font-family: var(--print-font); font-weight: 400;}
+.radio-caption {font-family: var(--reading-font); font-size: 1.05rem; line-height: 1.75; font-weight: 450; letter-spacing: .005em; text-align: left;}
+.translation p, .source-note, figcaption {line-height: 1.75;}
+.memory-fragment blockquote {font-weight: 400; line-height: 1.55;}
+.radio-play, .moment-button, .caption-toggle {font-family: var(--reading-font);}
+.flag-context-layout {grid-template-columns: minmax(280px,.9fr) minmax(0,1.1fr); align-items: start; gap: clamp(28px,5vw,65px);}
+.flag-comparison {display: grid; gap: 28px;}
+.flag-comparison .flag-archive {max-width: none; padding: 22px; background: #eee2ca; color: #382b20; border: 1px solid #ad9876; box-shadow: 0 5px 18px #0002;}
+.flag-comparison .flag-archive img {display: block; width: min(100%,300px); height: auto; margin: 0 auto; padding: 0; border: 0; box-shadow: none;}
+.flag-comparison .flag-archive figcaption {color: #382b20; text-align: left;}
+.flag-comparison figcaption p {font-size: .95rem; margin: 14px 0 0;}
+.flag-era {display: block; font-size: 1rem; color: #62462f; letter-spacing: .04em;}
+.flag-comparison > p {margin: 0;}
+.flag-interview {margin-top: 0;}
+@media(max-width:800px) {.flag-context-layout {grid-template-columns: minmax(0,1fr);} .flag-comparison .flag-archive {padding: 18px;} .radio-caption {font-size: 1rem;}}

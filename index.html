@@ -4,8 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Duvaliers: Second Independence</title>
+  <title>It Was a Beautiful Wedding</title>
 
+<style>
 /* THE WEDDING / MEMORY CHAPTER */
 
 .memory-chapter {
@@ -145,7 +146,6 @@
   }
 }
 
-  <style>
     /* -------------------------
    AGED PAPER / PERSONAL ARCHIVE STYLE
 ------------------------- */
@@ -921,6 +921,13 @@ button:focus-visible {
 }
 
   </style>
+  <link rel="stylesheet" href="documentary.css">
+  <script src="documentary.js" defer></script>
+  <script src="wedding-captions.js" defer></script>
+  <script src="february-captions.js" defer></script>
+  <script src="marie-moments.js" defer></script>
+  <script src="madame-jean-captions.js" defer></script>
+  <script src="flag-captions.js" defer></script>
 </head>
 
 <body>
@@ -928,46 +935,37 @@ button:focus-visible {
 <div id="opening-screen">
 
   <div class="opening-content">
-    <p class="opening-date">HAITI — FEBRUARY 7, 1986</p>
+    <p class="opening-date">HAITI — MAY 27, 1980</p>
 
     <div class="opening-line"></div>
 
     <h2 class="opening-title">
-      SECOND<br>
-      INDEPENDENCE
+      IT WAS A<br>
+      BEAUTIFUL<br>
+      WEDDING
     </h2>
 
     <p class="opening-description">
-      On February 7, 1986, the Duvalier
-      departed Haiti after nearly fifteen years
-      in power.
+      A wedding photograph. Three women’s memories of life in Haiti.
       <br><br>
-      For some, the day represented liberation.
-      For others, the decades that followed
-      complicated the meaning of freedom.
-      <br><br>
-      How do we remember a country
-      that has changed?
+      What they saw, what they heard, and the lives unfolding beyond the frame.
     </p>
 
-    <button id="enter-button" type="button">
-      ENTER THE DOCUMENTARY ↓
-    </button>
+    <a id="enter-button" href="#documentary">ENTER THE DOCUMENTARY</a>
   </div>
 
 </div>
 
-  <header>
+  <header id="documentary" tabindex="-1">
     <p class="label">An Interactive Oral History Documentary</p>
 
     <h1>
-      The Duvaliers:<br>
-      Second Independence
+      It Was a<br>
+      Beautiful Wedding
     </h1>
 
     <p class="subtitle">
-      Memory, power, and the contested history
-      of Haiti's Duvalier regime, 1957–1986.
+      A wedding photograph and women’s memories of life in Haiti under the Duvaliers.
     </p>
 
     <p class="label">
@@ -975,78 +973,42 @@ button:focus-visible {
     </p>
   </header>
 
-  <section>
+  
+<div class="radio-journey-tools">
+  <audio id="journey-radio-audio" preload="metadata" aria-label="Archival radio opening"><source src="audio/radio-opening-45s.mp3" type="audio/mpeg"></audio>
+  <button id="radio-intro-replay" type="button">Hear the radio opening</button>
+  <button id="radio-interlude-skip" type="button" hidden>Skip radio interlude</button>
+  <span id="radio-interlude-status" role="status"></span>
+  <details><summary>Radio source</summary><p>Opening 00:00–00:45 of <a href="audio/%C3%89ditorial%20J%27ai%20peur%20%28apr%C3%A8s%20l%E2%80%99agression%20sur%20le%20Pasteur%20Luc%20N%C3%A9r%C3%A9e%29.mp3">Éditorial J’ai peur (après l’agression sur le Pasteur Luc Nérée)</a>. Used as the introduction and short chapter transitions.</p></details>
+</div>
+
+  <nav class="chapter-navigation" aria-label="Documentary chapters">
+    <a href="#introduction">The photograph</a><a href="#voices">Port-au-Prince</a><a href="#wedding">The wedding</a><a href="#more-voices">School and distance</a><a href="#flag-context">The flag</a><a href="#february">February 7</a>
+  </nav>
+  <section id="introduction">
     <p class="label">Introduction / 01</p>
-
-    <h2>Who Gets to Tell History?</h2>
-
-    <p>
-      This interactive documentary explores the memories
-      of Haitians who lived during the Duvalier regime.
-    </p>
-
-    <p>
-      
-<p>
-  What does it mean to remember a country that no longer
-  exists in the form you once knew?
-</p>
-
-<p>
-  Through Haitian Creole oral histories, French-language
-  archival broadcasts, family photographs, and English
-  translations, The Duvaliers: Second Independence
-  explores the relationship between personal memory,
-  political history, and nostalgia.
-</p>
-
-<p>
-  Drawing on Svetlana Boym's distinction between
-  restorative and reflective nostalgia, this documentary
-  examines how memories of Haiti under the Duvalier
-  regime can be affectionate, critical, contradictory,
-  and deeply shaped by displacement.
-</p>
-
-<p>
-  Rather than reconstructing one definitive account
-  of the past, this project invites visitors to listen
-  to the people who remember it.
-</p>
-
-    </p>
-
-    <p>
-      Original recordings in Haitian Creole and French
-      will be accompanied by English translations.
-    </p>
+    <h2>The Photograph</h2>
+    <p>A wedding photograph. Three women’s recollections of life in Haiti.</p>
+    <p>Listen in Haitian Creole and French, with English translations for selected passages.</p>
   </section>
 
-<section id="voices" class="oral-history">
+<section id="voices" class="oral-history scroll-chapter">
+  <div class="chapter-backdrop city-backdrop" aria-hidden="true">
+    <div class="backdrop-image is-active" data-scene="city" style="background-image: url('photos/port-au-prince.jpg')"></div>
+    <div class="backdrop-image" data-scene="postcard" style="background-image: url('photos/postcard%20for%20portauprince.jpg')"></div>
+  </div>
+  <div class="chapter-content">
 
   <p class="label">CHAPTER ONE / ORAL HISTORY</p>
 
   <h2>The Haiti They Remember</h2>
 
   <p>
-    Through the memories of Andremene Chatelier,
-    this chapter explores the relationship between
-    personal nostalgia and political history.
+    Andremene Chatelier remembers life outside Port-au-Prince.
   </p>
 
   
-<figure class="archive-photo">
-  <img
-   src="photos/port-au-prince.jpg"
-    alt="Archival photograph of Port-au-Prince, Haiti"
-  >
-
-  <figcaption>
-    Port-au-Prince, Haiti
-    <br>
-    <small>Archival photograph — date and source to be verified</small>
-  </figcaption>
-</figure>
+<div class="voices-layout">
 
 
   <div class="interview-container">
@@ -1073,7 +1035,7 @@ button:focus-visible {
     <small>ORIGINAL AUDIO / HAITIAN CREOLE</small>
   </div>
 
-  <audio id="archive-audio" preload="metadata">
+  <audio id="archive-audio" controls preload="metadata" aria-label="Andremene Chatelier interview">
    <source src="audio/andremene-haiti.mp3.mp4" type="audio/mp4">
   </audio>
 
@@ -1085,6 +1047,8 @@ button:focus-visible {
     <span id="radio-time">00:00</span>
   </div>
 
+  <p id="interview-playback-status" class="audio-status" role="status"></p>
+  <a class="audio-fallback" href="audio/andremene-haiti.mp3.mp4">Open original recording</a>
   <input
     id="radio-progress"
     type="range"
@@ -1094,6 +1058,8 @@ button:focus-visible {
     aria-label="Audio playback position"
   >
 
+  <button class="caption-toggle" type="button" aria-controls="radio-caption" aria-expanded="true">Hide English excerpt</button>
+  <p class="caption-note" id="interview-caption-note">English excerpt · not time-synchronized</p>
   <div class="radio-caption" id="radio-caption"
        aria-live="off">
     
@@ -1112,24 +1078,47 @@ if you go to Port-au-Prince Beautiful things, beautiful homes, beautiful."
       <summary>Read English Translation</summary>
 
       <p>
-        English translation of the selected
-        Haitian Creole excerpt will appear here.
+        "Port-au-Prince was beautiful during this time if you were
+to go to Port-au-Prince during this time... Beautiful things
+if you go to Port-au-Prince Beautiful things, beautiful homes, beautiful."
       </p>
     </details>
 
     <p class="source-note">
       Original language: Haitian Creole<br>
-      English translation provided for accessibility.
+      Selected English excerpt; full timed translation pending.
     </p>
 
   </div>
 
+  <div class="city-sequence" aria-label="Port-au-Prince archival photographs">
+    <p class="sequence-intro">Scroll to move through Port-au-Prince. Listen at your own pace.</p>
+    <figure class="archive-photo scene-step" data-scene="city">
+  <img
+   src="photos/port-au-prince.jpg"
+    alt="Archival photograph of Port-au-Prince, Haiti"
+  >
+
+  <figcaption>
+    Port-au-Prince, Haiti
+    <br>
+    <small>Archival photograph — <a href="https://ufdc.ufl.edu/CA00500134/00001/images" target="_blank" rel="noopener noreferrer">University of Florida Digital Collections</a>. Date to be verified.</small>
+  </figcaption>
+</figure>
+    <figure class="archive-photo scene-step" data-scene="postcard">
+      <img src="photos/postcard%20for%20portauprince.jpg" alt="Archival postcard of Port-au-Prince" loading="lazy">
+      <figcaption>Port-au-Prince postcard<br><small>Source: <a href="https://ufdc.ufl.edu/CA00500133/00001/images" target="_blank" rel="noopener noreferrer">University of Florida Digital Collections</a>. Date to be verified.</small></figcaption>
+    </figure>
+  </div>
+  </div>
+  </div>
 </section>
 
-<script>
+<script type="text/plain" data-preserved="original-radio-controller">
   const radio = document.querySelector(".vintage-radio");
   const audio = document.getElementById("archive-audio");
   const playButton = document.getElementById("radio-play");
+  const playbackStatus = document.getElementById("interview-playback-status");
   const progress = document.getElementById("radio-progress");
   const timeDisplay = document.getElementById("radio-time");
   const waves = document.getElementById("radio-waves");
@@ -1146,6 +1135,7 @@ if you go to Port-au-Prince Beautiful things, beautiful homes, beautiful."
       try {
         await audio.play();
       } catch (error) {
+        playbackStatus.textContent = "The recording could not play. Please try again or open the audio link below.";
         console.error("Audio could not play:", error);
       }
     } else {
@@ -1154,6 +1144,7 @@ if you go to Port-au-Prince Beautiful things, beautiful homes, beautiful."
   });
 
   audio.addEventListener("play", () => {
+    playbackStatus.textContent = "";
     radio.classList.add("playing");
     playButton.textContent = "Ⅱ PAUSE RECORDING";
   });
@@ -1290,7 +1281,9 @@ if you go to Port-au-Prince Beautiful things, beautiful homes, beautiful."
 
 <!-- CHAPTER: THE WEDDING -->
 
-<section id="wedding" class="memory-chapter">
+<section id="wedding" class="memory-chapter scroll-chapter">
+  <div class="chapter-backdrop wedding-backdrop" aria-hidden="true"></div>
+  <div class="chapter-content">
 
   <p class="memory-label">
     CHAPTER TWO / 1980
@@ -1310,6 +1303,105 @@ if you go to Port-au-Prince Beautiful things, beautiful homes, beautiful."
     accounts passed between communities.
   </p>
 
+  <div class="perspective-switch" aria-label="Two perspectives on the wedding">
+    <p class="label">ONE PHOTOGRAPH / TWO RECOLLECTIONS</p>
+    <p>Andremene remembers hearing about the wedding from outside the capital. Marie remembers its spectacle from Port-au-Prince. Listen to the different ways the same event reached their lives.</p>
+    <div class="perspective-actions">
+      <button type="button" class="moment-button" data-recording="wedding-audio" data-start="0" data-end="41.256" data-target="wedding-play">Listen to Andremene <small>Outside the capital</small></button>
+      <button type="button" class="moment-button" data-recording="marie-florence-long-audio" data-start="23" data-end="1959.957" data-target="marie-florence-long">Listen to Marie <small>From Port-au-Prince</small></button>
+    </div>
+  </div>
+
+  <div class="wedding-layout">
+  <div class="interview-container wedding-interview">
+    <p class="label">RECORDED TESTIMONY / HAITIAN CREOLE</p>
+    <h3>Remembering the Wedding</h3>
+    <div class="vintage-radio">
+      <div class="radio-top">
+        <span>RADIO AYITI / ARCHIVE 02</span>
+        <span class="on-air"><span class="radio-light"></span>ON AIR</span>
+      </div>
+      <div class="radio-display">
+        <div class="radio-waves" id="wedding-waves" aria-hidden="true"></div>
+        <p>ANDREMENE CHATELIER</p>
+        <small>ORIGINAL AUDIO / HAITIAN CREOLE</small>
+      </div>
+    <audio id="wedding-audio" controls preload="metadata" aria-label="The Wedding interview">
+      <source src="audio/the-wedding.mp3" type="audio/mpeg">
+      Your browser does not support audio playback. <a href="audio/the-wedding.mp3">Listen to the wedding recording</a>.
+    </audio>
+    <div class="radio-controls">
+      <button id="wedding-play" class="radio-play" type="button">▶ PLAY RECORDING</button>
+      <span id="wedding-time" class="radio-time">00:00</span>
+    </div>
+    <p id="wedding-playback-status" class="audio-status" role="status"></p>
+    <a class="audio-fallback" href="audio/the-wedding.mp3">Open original recording</a>
+    <input id="wedding-progress" class="radio-progress" type="range" min="0" max="100" step="0.1" value="0" aria-label="Wedding audio playback position">
+    <p id="wedding-caption-note" class="source-note">English translation available below.</p>
+    <button class="caption-toggle wedding-caption-toggle" type="button" aria-controls="wedding-caption" aria-expanded="true" data-timed="true">Hide English captions</button>
+    <div id="wedding-caption" class="radio-caption wedding-caption" aria-live="off"></div>
+    </div>
+    <details class="translation">
+      <summary>Read the full English translation</summary>
+      <p>We heard them say it was a beautiful wedding.</p>
+      <p>It was something</p>
+      <p>We didn't know</p>
+      <p>In the country,</p>
+      <p>where I come from<br>The politicians would say</p>
+      <p>they would do something for the country</p>
+      <p>they never</p>
+      <p>got to us.</p>
+      <p>We came from</p>
+      <p>the outer city. Things never got to us. Lots happened in Port-au-Prince.</p>
+      <p>But we didn't have phones at time so we didn't know.</p>
+      <p>But now you see people with phones</p>
+      <p>You can take a photo.<br>You can go far.</p>
+      <p>You can take your phone and see everything.</p>
+      <p>But we didn't have that at the time.</p>
+      <p>And it is what I am good at.</p>
+      <p>I am happy to be here.</p>
+      <p>I'm not going to say anything else.</p>
+      <p><a href="captions/the-wedding.en.vtt" download>Download English captions (WebVTT)</a></p>
+    </details>
+  </div>
+  <div class="wedding-sequence">
+    <article id="marie-florence-long" class="interview-scene" aria-labelledby="marie-florence-long-heading">
+      <div class="interview-introduction">
+        <p class="label">FROM PORT-AU-PRINCE / MARIE’S RECOLLECTION</p>
+        <h3 id="marie-florence-long-heading">Marie Florence Joacinthe</h3>
+        <p class="recording-duration">Full conversation · begins at 00:23</p>
+        <p>Marie grew up in Port-au-Prince. She recognizes the people in the photograph, remembers the ceremony on television, and recalls the conversations around Michèle Bennett’s second marriage.</p>
+        <p>The wedding’s grandeur and her memories of dictatorship sit within the same conversation. These are her recollections, in her own voice.</p>
+        <p class="source-note">English translations for selected passages, reviewed with the interviewer. The full recording also includes archival audio played during the conversation.</p>
+        <div class="moment-list" aria-label="Selected moments from Marie’s interview">
+          <button type="button" class="moment-button" data-recording="marie-florence-long-audio" data-start="23" data-end="47.11">Meet Marie <small>00:23–00:47</small></button>
+          <button type="button" class="moment-button" data-recording="marie-florence-long-audio" data-start="57.23" data-end="81.69">Recognizing the photograph <small>00:57–01:22</small></button>
+          <button type="button" class="moment-button" data-recording="marie-florence-long-audio" data-start="88.31" data-end="127.669">The ceremony and its guests <small>01:28–02:08</small></button>
+          <button type="button" class="moment-button" data-recording="marie-florence-long-audio" data-start="145.05" data-end="151.95">Watching on television <small>02:25–02:32</small></button>
+          <button type="button" class="moment-button" data-recording="marie-florence-long-audio" data-start="207.91" data-end="235.97">A second marriage; people talking <small>03:28–03:56</small></button>
+          <button type="button" class="moment-button" data-recording="marie-florence-long-audio" data-start="434.99" data-end="440.69">“They asked him to leave” <small>07:15–07:21</small></button>
+          <button type="button" class="moment-button" data-recording="marie-florence-long-audio" data-start="482.01" data-end="543.95">Remembering dictatorship and the Macoutes <small>08:02–09:04 · English draft</small></button>
+        </div>
+        <p class="source-note">Each selection stops at the end of the passage. The radio’s play button continues the full recording.</p>
+        <details class="translation"><summary>Read the selected English passages</summary><div id="marie-selected-transcript"></div></details>
+      </div>
+      <div class="interview-container">
+        <div class="vintage-radio">
+          <div class="radio-top"><span>RADIO AYITI / ORAL HISTORY</span><span class="on-air"><span class="radio-light"></span>ON AIR</span></div>
+          <div class="radio-display"><div class="radio-waves" id="marie-florence-long-waves" aria-hidden="true"></div><p>MARIE FLORENCE JOACINTHE</p><small>ORIGINAL INTERVIEW</small></div>
+          <audio id="marie-florence-long-audio" data-start-at="23" controls preload="metadata" aria-label="Marie Florence Joacinthe interview"><source src="audio/marie%20florence.mp3" type="audio/mpeg"><a href="audio/marie%20florence.mp3">Listen to this interview</a>.</audio>
+          <div class="radio-controls"><button id="marie-florence-long-play" class="radio-play" type="button">▶ PLAY RECORDING</button><span id="marie-florence-long-time" class="radio-time">00:00</span></div>
+          <p id="marie-florence-long-status" class="audio-status" role="status"></p>
+          <a class="audio-fallback" href="audio/marie%20florence.mp3">Open original recording</a>
+          <input id="marie-florence-long-progress" class="radio-progress" type="range" min="0" max="100" step="0.1" value="0" aria-label="Marie Florence playback position">
+        <p class="source-note">English captions cover selected passages.</p>
+          <button class="caption-toggle" type="button" aria-controls="marie-long-caption" aria-expanded="true" data-timed="true">Hide English captions</button>
+          <div id="marie-long-caption" class="radio-caption" aria-live="off"></div>
+          <p class="source-note"><a href="captions/marie-florence-selected.en.vtt" download>Download selected English captions</a></p>
+        </div>
+      </div>
+    </article>
+
   <div class="memory-fragment">
     <span>01 / THE CELEBRATION</span>
 
@@ -1322,15 +1414,12 @@ if you go to Port-au-Prince Beautiful things, beautiful homes, beautiful."
   </div>
 
   <figure class="wedding-photo">
-    <div class="photo-placeholder">
-      ARCHIVAL PHOTOGRAPH
-      <small>Wedding image to be added</small>
-    </div>
-
-    <figcaption>
-      Jean-Claude Duvalier and Michèle Bennett,
-      1980. Image source pending.
-    </figcaption>
+    <img src="photos/wedding-couple.png" alt="Jean-Claude Duvalier and Michèle Bennett seated during their wedding ceremony" loading="lazy">
+    <figcaption>Jean-Claude Duvalier and Michèle Bennett, 1980.<br><small>Article source: SWI swissinfo.ch — <a href="https://www.swissinfo.ch/eng/society/former-haitian-dictator-jean-claude-duvalier-dies-at-63/40895016" target="_blank" rel="noopener noreferrer">Former Haitian dictator Jean-Claude Duvalier dies at 63</a>.</small></figcaption>
+  </figure>
+  <figure class="wedding-photo wedding-portrait">
+    <img src="photos/wedding-ceremony.png" alt="Michèle Bennett seated beside another woman at the wedding ceremony" loading="lazy">
+    <figcaption>At the wedding ceremony.<br><small>Article source: Polo Lifestyles — <a href="https://www.pololifestyles.com/single-post/michele-bennett-duvalier" target="_blank" rel="noopener noreferrer">Michele Bennett Duvalier: Never Complain, Never Explain</a>.</small></figcaption>
   </figure>
 
   <div class="memory-fragment">
@@ -1355,25 +1444,152 @@ if you go to Port-au-Prince Beautiful things, beautiful homes, beautiful."
     <p>— Andremene Chatelier, translated interview</p>
   </div>
 
-  <div class="memory-reflection">
-    <p class="memory-label">
-      A QUESTION OF MEMORY
-    </p>
-
-    <h3>
-      Can we be nostalgic for
-      something we never saw?
-    </h3>
-
-    <p>
-      Drawing on Svetlana Boym's ideas about
-      reflective nostalgia, this chapter considers
-      how personal memory is shaped by distance,
-      fragments, and stories told by others.
-    </p>
   </div>
+  </div>
+  <details class="article-source translation">
+    <summary>View the article excerpt used in the background</summary>
+    <p>Source: The Washington Post — <a href="https://www.washingtonpost.com/archive/politics/1980/05/28/duvalier-weds-in-style/52843118-8bf3-485d-8909-f95ce6e4dd13/" target="_blank" rel="noopener noreferrer">Duvalier Weds in Style</a>, <time datetime="1980-05-28">May 28, 1980</time>.</p>
+    <p><em>Haiti, the Hemisphere's Poorest Nation, To Pay $3 Million for Flowery Nuptials</em></p>
+    <p>The final sentence is cropped in the supplied image.</p>
+    <img src="photos/wedding-article-excerpt.png" alt="Article excerpt discussing the reported wedding cost, flowers brought from Miami, preparations, and guests" loading="lazy">
+    <p>Because of its political sensitivity, the government has not said how much the wedding cost. But sources involved said it cost between $3 million and $5 million.</p>
+    <p>Three florists flew in flowers from Miami to fill the cathedral and Duvalier's sprawling ranch in Croix-di-Bouquet, which also underwent extensive renovation in the past several weeks, taking on extra plumbing and a garden pavilion.</p>
+    <p>Most shops closed early but hairdressers and dressmakers did a brisk business among women invited to the cathedral and the ranch party afterwards. The 2,000 guests were drawn mostly from the country's tiny wealthy class. But the government also set aside $300,000 for [excerpt ends here]</p>
+  </details>
+
+  </div>
+</section>
+
+<section id="more-voices" class="listening-chapter">
+  <p class="label">MORE VOICES / SCHOOL AND DISTANCE</p>
+  <h2>School and Distance</h2>
+  <p>In these conversations, “the Ville” means the capital, Port-au-Prince.</p>
+  <p>Andremene’s aunt knew an educator who helped her attend school.</p>
+
+    <article id="madame-jan" class="interview-scene" aria-labelledby="madame-jan-heading">
+      <div class="interview-introduction">
+        <p class="label">RECORDED CONVERSATION / 01</p>
+        <h3 id="madame-jan-heading">Madame Jean</h3>
+        <p class="recording-duration">31:33 · Original recording</p>
+        <p>Madame Jean remembers growing up outside the capital, trading goods, raising her children, and leaving for Saint Martin.</p><p class="source-note">English translation supplied by the interviewer. Unclear passages are marked for review.</p>
+      </div>
+      <div class="interview-container">
+        <div class="vintage-radio">
+          <div class="radio-top"><span>RADIO AYITI / ORAL HISTORY</span><span class="on-air"><span class="radio-light"></span>ON AIR</span></div>
+          <div class="radio-display"><div class="radio-waves" id="madame-jan-waves" aria-hidden="true"></div><p>MADAME JEAN</p><small>ORIGINAL INTERVIEW</small></div>
+          <audio id="madame-jan-audio" controls preload="metadata" aria-label="Madame Jean interview"><source src="audio/Madame%20Jan.mp3" type="audio/mpeg"><a href="audio/Madame%20Jan.mp3">Listen to this interview</a>.</audio>
+          <div class="radio-controls"><button id="madame-jan-play" class="radio-play" type="button">▶ PLAY RECORDING</button><span id="madame-jan-time" class="radio-time">00:00</span></div>
+          <p id="madame-jan-status" class="audio-status" role="status"></p>
+          <a class="audio-fallback" href="audio/Madame%20Jan.mp3">Open original recording</a>
+          <input id="madame-jan-progress" class="radio-progress" type="range" min="0" max="100" step="0.1" value="0" aria-label="Madame Jean playback position">
+          <button class="caption-toggle" type="button" aria-controls="madame-jan-caption" aria-expanded="true" data-timed="true">Hide English captions</button>
+          <div id="madame-jan-caption" class="radio-caption" aria-live="off"></div>
+          <p class="source-note"><a href="captions/madame-jean.en.vtt" download>Download English captions</a> · <a href="captions/Madame%20Jan.pdf">Read supplied transcript</a></p>
+
+        </div>
+      </div>
+    </article>
+
 
 </section>
 
+<section id="flag-context" class="historical-context" aria-labelledby="flag-heading">
+  <p class="label">THE FLAG / 1806 · 1964 · 1986</p>
+  <h2 id="flag-heading">The flag in the frame</h2>
+  <div class="flag-context-layout">
+    <div class="flag-comparison">
+      <figure class="flag-archive">
+        <img src="photos/haiti-flag-1806.jpg" alt="Blue and red horizontal bands with Haiti’s coat of arms on a central white square" width="300" height="200" loading="lazy">
+        <figcaption><span class="flag-era">1806 / BLUE AND RED</span>
+          <p>After Dessalines’s assassination on October 17, 1806, Henri Christophe ruled the north and Alexandre Pétion the south and west. Pétion returned to blue and red, with the Republic’s coat of arms on a white square, a liberty cap, and the motto <em>L’union fait la force</em> — strength in unity.</p>
+        </figcaption>
+      </figure>
+      <figure class="flag-archive">
+        <img src="photos/haiti-flag-1964.jpg" alt="Haiti’s flag used under the Duvaliers: vertical black and red bands with the coat of arms at the center" width="300" height="200" loading="lazy">
+        <figcaption><span class="flag-era">1964–1986 / BLACK AND RED</span>
+          <p>Elected in 1957, François Duvalier established a single-party system in 1963. The May 25, 1964 constitution restored black and red, retaining the coat of arms; the flag became official on June 21. Jean-Claude succeeded him as president for life in 1971.</p>
+        </figcaption>
+      </figure>
+      <p class="source-note"><strong>1986:</strong> Following Jean-Claude’s departure amid a popular uprising, blue and red returned on February 17. The 1987 constitution confirmed the design.</p>
+      <p class="source-note">Flag illustrations and historical timeline: <a href="https://ambassadehaiti-taiwan.com/flag-and-coat-of-arms/" target="_blank" rel="noopener noreferrer">Embassy of Haiti in Taiwan — Flag and coat of arms</a>. Text abridged from the embassy’s account.</p>
+    </div>
+    <div>
+      <div class="interview-container flag-interview">
+        <p class="label">ARCHIVAL BROADCAST / SUPPORT FOR JEAN-CLAUDE DUVALIER</p>
+        <h3>Sipò pou Jean-Claude Duvalier</h3>
+        <p class="source-note">Identified by the interviewer as a broadcast after his exile. The speaker argues for the black-and-red flag; the historical claims and political interpretation are the speaker’s.</p>
+        <div class="vintage-radio">
+          <div class="radio-top"><span>RADIO AYITI / ARCHIVE</span><span class="on-air"><span class="radio-light"></span>ON AIR</span></div>
+          <div class="radio-display"><div class="radio-waves" id="flag-waves" aria-hidden="true"></div><p>THE FLAG / A RADIO VOICE</p><small>ORIGINAL RECORDING</small></div>
+          <audio id="flag-audio" controls preload="metadata" data-start-at="135" aria-label="Pro-Duvalier broadcast discussing the flag"><source src="audio/Sip%C3%B2%20pou%20Jean-Claude%20Duvalier.mp3" type="audio/mpeg"><a href="audio/Sip%C3%B2%20pou%20Jean-Claude%20Duvalier.mp3">Listen to the recording</a>.</audio>
+          <div class="radio-controls"><button id="flag-play" class="radio-play" type="button">▶ PLAY RECORDING</button><span id="flag-time" class="radio-time">02:15</span></div>
+          <p id="flag-status" class="audio-status" role="status"></p>
+          <a class="audio-fallback" href="audio/Sip%C3%B2%20pou%20Jean-Claude%20Duvalier.mp3">Open original recording</a>
+          <input id="flag-progress" class="radio-progress" type="range" min="0" max="100" step="0.1" value="0" aria-label="Flag recording playback position">
+          <p class="source-note">Begins at 02:15. English translation supplied by the interviewer; some wording remains uncertain.</p>
+          <button class="caption-toggle" type="button" aria-controls="flag-caption" aria-expanded="true" data-timed="true">Hide English captions</button>
+          <div id="flag-caption" class="radio-caption" aria-live="off"></div>
+        </div>
+        <details class="translation"><summary>Read the supplied flag translation</summary>
+          <div id="flag-transcript"></div>
+          <p><strong>03:01 onward — draft translation; ending time not supplied</strong></p>
+          <p>“And to be honest, not everything matches the match, the gentlemen have disentangled blue and red, which means that the majority Haitian citizen, little African nègre, black Haitian, they make up for 90% of the population, which means the represented pact, the citizen pact, belongs to the country.”</p>
+          <p class="source-note">This paragraph is preserved as supplied for review; its wording is not yet clear enough for finished timed captions.</p>
+          <p><a href="captions/flag-broadcast.en.vtt" download>Download timed English passage</a></p>
+        </details>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="february" class="final-chapter scroll-chapter">
+  <div class="chapter-backdrop february-backdrop" aria-hidden="true"></div>
+  <div class="chapter-content">
+  <p class="label">FINAL CHAPTER / FEBRUARY 7</p>
+  <h2>The Seventh of February</h2>
+  <div class="interview-container">
+    <p class="label">TESTIMONY / SONG</p>
+    <h3>The Seventh of February</h3>
+    <div class="vintage-radio">
+      <div class="radio-top"><span>RADIO AYITI / ARCHIVE 03</span><span class="on-air"><span class="radio-light"></span>ON AIR</span></div>
+      <div class="radio-display">
+        <div class="radio-waves" id="february-waves" aria-hidden="true"></div>
+        <p>THE SEVENTH OF FEBRUARY</p><small>ANDREMENE CHATELIER / 7 FEVRIER</small>
+      </div>
+      <audio id="february-audio" controls preload="metadata" aria-label="Andremene Chatelier followed by the Seventh of February song">
+        <source src="audio/7th-of-February-with-song.mp3" type="audio/mpeg">
+        <a href="audio/7th-of-February-with-song.mp3">Listen to the final recording</a>.
+      </audio>
+      <div class="radio-controls"><button id="february-play" class="radio-play" type="button">▶ PLAY RECORDING</button><span id="february-time" class="radio-time">00:00</span></div>
+      <p id="february-playback-status" class="audio-status" role="status"></p>
+      <a class="audio-fallback" href="audio/7th-of-February-with-song.mp3">Open complete recording</a>
+      <input id="february-progress" class="radio-progress" type="range" min="0" max="100" step="0.1" value="0" aria-label="Final recording playback position">
+      <p class="caption-note">English captions · selected excerpt</p>
+      <button class="caption-toggle" type="button" aria-controls="february-caption" aria-expanded="true" data-timed="true">Hide English captions</button>
+      <div id="february-caption" class="radio-caption" aria-live="off"></div>
+      <details class="translation">
+        <summary>Read English excerpt</summary>
+        <p>7th of February, Haiti was released. Second Independence</p>
+        <p>That means they held the country in capture</p>
+        <p>and then the people came to see these issues</p>
+        <p>and then they left and left the presidency.</p>
+        <p>They exiled them. They made a song about it</p>
+        <p>February 7th!</p>
+        <p>Haiti is liberated!</p>
+        <p>Haiti was liberated!</p>
+        <p>2nd independence</p>
+        <p><a class="audio-fallback" href="captions/7th-of-February.en.vtt" download>Download English captions (WebVTT)</a></p>
+      </details>
+    </div>
+  </div>
+  <p class="source-note final-source-note">Andremene Chatelier, followed by the supplied “7 Fevrier” recording.</p>
+  <p class="source-note final-source-note"><a href="audio/7th-of-February.mp3">Original interview excerpt</a> · <a href="video/7th-of-february-song.mp4" target="_blank" rel="noopener">View the supplied song clip</a></p>
+  </div>
+</section>
+<div class="scroll-audio-control">
+  <button id="scroll-audio-toggle" type="button" aria-pressed="false">Enable scroll audio</button>
+  <span id="scroll-audio-status" role="status"></span>
+</div>
 </body>
 </html>
