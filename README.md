@@ -1,4 +1,4 @@
-# It Was a Beautiful Wedding
+# The Duvaliers: Second Independence
 
 An interactive oral-history documentary beginning with a photograph of Michèle Bennett and Jean-Claude Duvalier’s wedding and following three Haitian women’s memories of life in and beyond the capital.
 
@@ -16,4 +16,4 @@ The project includes Haitian Creole and French recordings with English translati
 - `audio/`, `photos/`, `video/`, and `fonts/`: local media and typography.
 - `index copy.html`: preserved earlier version.
 
-Previously titled *The Duvaliers: Second Independence*. The repository folder retains its existing name; references to second independence remain in the interview testimony.
+The title draws on the interview testimony about second independence, leaving room for different memories and interpretations.
